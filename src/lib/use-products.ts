@@ -1,13 +1,21 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { PRODUCTS, type Product } from "@/data/catalog";
+import {
+  PRODUCTS,
+  getAllCategories,
+  registerCategories,
+  type Category,
+  type Product,
+} from "@/data/catalog";
 
 // Hook para cargar productos desde la API (catálogo base + overrides de D1)
-// Usa PRODUCTS como estado inicial para mostrar inmediatamente
-// Luego actualiza con los overrides cuando la API responde
+// Arranca vacío (para no mostrar productos que el admin ya eliminó) y,
+// si la API falla, usa el catálogo base como respaldo.
+// También trae las categorías creadas desde el panel admin.
 export function useProducts() {
-  const [products, setProducts] = useState<Product[]>(PRODUCTS);
+  const [products, setProducts] = useState<Product[]>([]);
+  const [categories, setCategories] = useState<Category[]>(getAllCategories);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -16,14 +24,24 @@ export function useProducts() {
     fetch("/api/admin/products?limit=1000", { cache: "no-store" })
       .then((res) => res.json())
       .then((data) => {
-        if (mounted && data.success && data.data?.items) {
+        if (!mounted) return;
+        if (data.success && data.data?.items) {
+          if (Array.isArray(data.categories)) {
+            registerCategories(data.categories);
+            setCategories(getAllCategories());
+          }
           setProducts(data.data.items);
-          setLoading(false);
+        } else {
+          setProducts(PRODUCTS);
         }
+        setLoading(false);
       })
       .catch((err) => {
         console.warn("Error cargando productos desde API, usando catálogo base:", err);
-        if (mounted) setLoading(false);
+        if (mounted) {
+          setProducts(PRODUCTS);
+          setLoading(false);
+        }
       });
 
     return () => {
@@ -31,5 +49,5 @@ export function useProducts() {
     };
   }, []);
 
-  return { products, loading };
+  return { products, categories, loading };
 }

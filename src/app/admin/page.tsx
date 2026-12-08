@@ -59,8 +59,16 @@ import {
 } from "@/components/ui/table";
 import { Switch } from "@/components/ui/switch";
 import { toast } from "sonner";
-import { PRODUCTS, CATEGORIES, type Product, type Category } from "@/data/catalog";
+import {
+  PRODUCTS,
+  getAllCategories,
+  registerCategories,
+  type Product,
+  type Category,
+} from "@/data/catalog";
 import { ImagePickerModal } from "@/components/admin/image-picker-modal";
+import { CategoriesView } from "@/components/admin/categories-view";
+import { CleanupView } from "@/components/admin/cleanup-view";
 
 // ============================================================
 // STORE SIMPLE (Zustand-like con useState)
@@ -139,7 +147,14 @@ export default function AdminPage() {
     return <LoginForm onLogin={handleLogin} />;
   }
 
-  return <Dashboard products={state.products} setProducts={(p) => setState((s) => ({ ...s, products: p }))} onLogout={handleLogout} />;
+  return (
+    <Dashboard
+      token={state.token || ""}
+      products={state.products}
+      setProducts={(p) => setState((s) => ({ ...s, products: p }))}
+      onLogout={handleLogout}
+    />
+  );
 }
 
 // ============================================================
@@ -223,18 +238,45 @@ function LoginForm({ onLogin }: { onLogin: (token: string) => void }) {
 // ============================================================
 // DASHBOARD
 // ============================================================
-type View = "dashboard" | "products" | "bcv" | "marcos";
+type View = "dashboard" | "products" | "categories" | "cleanup" | "bcv" | "marcos";
 
 function Dashboard({
+  token,
   products,
   setProducts,
   onLogout,
 }: {
+  token: string;
   products: Product[];
   setProducts: (p: Product[]) => void;
   onLogout: () => void;
 }) {
   const [view, setView] = useState<View>("dashboard");
+  const [customCategoryIds, setCustomCategoryIds] = useState<string[]>([]);
+
+  // Cargar categorías creadas desde el panel (D1) y registrarlas junto a las base
+  const reloadCategories = useCallback(() => {
+    fetch("/api/admin/categories", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.success) {
+          registerCategories(data.categories || []);
+          setCustomCategoryIds(data.customIds || []);
+        }
+      })
+      .catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    reloadCategories();
+  }, [reloadCategories]);
+
+  const reloadProducts = () =>
+    fetch("/api/admin/products?limit=1000", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.success && data.data?.items) setProducts(data.data.items);
+      });
   const [editingProduct, setEditingProduct] = useState<Product | null>(null);
   const [showProductForm, setShowProductForm] = useState(false);
 
@@ -243,7 +285,7 @@ function Dashboard({
   const featuredCount = products.filter((p) => p.isFeatured).length;
   const lowStock = products.filter((p) => p.stock < 10).length;
   const totalValue = products.reduce((acc, p) => acc + p.price * p.stock, 0);
-  const categories = CATEGORIES.length;
+  const categories = getAllCategories().length;
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -291,6 +333,22 @@ function Dashboard({
               <Badge variant="secondary" className="ml-auto hidden lg:inline">{totalProducts}</Badge>
             </Button>
             <Button
+              variant={view === "categories" ? "default" : "ghost"}
+              onClick={() => setView("categories")}
+              className={`w-full justify-start ${view === "categories" ? "gradient-ivmn text-white" : "text-gray-700"}`}
+            >
+              <Tag className="h-4 w-4 lg:mr-2" />
+              <span className="hidden lg:inline">Categorías</span>
+            </Button>
+            <Button
+              variant={view === "cleanup" ? "default" : "ghost"}
+              onClick={() => setView("cleanup")}
+              className={`w-full justify-start ${view === "cleanup" ? "bg-red-600 text-white hover:bg-red-700" : "text-gray-700"}`}
+            >
+              <Trash2 className="h-4 w-4 lg:mr-2" />
+              <span className="hidden lg:inline">Limpiar tienda</span>
+            </Button>
+            <Button
               variant={view === "bcv" ? "default" : "ghost"}
               onClick={() => setView("bcv")}
               className={`w-full justify-start ${view === "bcv" ? "gradient-ivmn text-white" : "text-gray-700"}`}
@@ -333,6 +391,22 @@ function Dashboard({
                 setEditingProduct(null);
                 setShowProductForm(true);
               }}
+            />
+          )}
+          {view === "categories" && (
+            <CategoriesView
+              token={token}
+              products={products}
+              customIds={customCategoryIds}
+              onChanged={reloadCategories}
+            />
+          )}
+          {view === "cleanup" && (
+            <CleanupView
+              token={token}
+              totalProducts={totalProducts}
+              onProductsDeleted={() => setProducts([])}
+              onProductsRestored={reloadProducts}
             />
           )}
           {view === "bcv" && <BcvView />}
@@ -1111,7 +1185,7 @@ function MarcosView() {
             className="border border-emerald-200 rounded-md px-3 py-2 text-sm bg-white"
           >
             <option value="">📦 Todas las categorías</option>
-            {CATEGORIES.map((cat) => (
+            {getAllCategories().map((cat) => (
               <option key={cat.id} value={cat.id.replace("cat-", "").toUpperCase().slice(0, 4)}>
                 {cat.name}
               </option>
@@ -1343,7 +1417,7 @@ function ProductsView({
           </SelectTrigger>
           <SelectContent>
             <SelectItem value="all">Todas las categorías</SelectItem>
-            {CATEGORIES.map((c) => (
+            {getAllCategories().map((c) => (
               <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>
             ))}
           </SelectContent>
@@ -1367,7 +1441,7 @@ function ProductsView({
             </TableHeader>
             <TableBody>
               {current.map((p) => {
-                const cat = CATEGORIES.find((c) => c.id === p.categoryId);
+                const cat = getAllCategories().find((c) => c.id === p.categoryId);
                 return (
                   <TableRow key={p.id} className="hover:bg-emerald-50/30">
                     <TableCell>
@@ -1492,7 +1566,7 @@ function ProductForm({
   const [form, setForm] = useState<Product>(
     product || {
       id: `prod-custom-${Date.now()}`,
-      categoryId: CATEGORIES[0]?.id || "cat-accesorios",
+      categoryId: getAllCategories()[0]?.id || "cat-accesorios",
       sku: `IVMN-CUST-${Date.now()}`,
       name: "",
       slug: "",
@@ -1694,7 +1768,7 @@ function ProductForm({
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  {CATEGORIES.map((c) => (
+                  {getAllCategories().map((c) => (
                     <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>
                   ))}
                 </SelectContent>
@@ -1836,7 +1910,7 @@ function ProductForm({
         open={showImagePicker}
         onOpenChange={setShowImagePicker}
         currentSku={form.sku}
-        categories={CATEGORIES.map((c) => ({
+        categories={getAllCategories().map((c) => ({
           prefix: c.id.replace("cat-", "").toUpperCase().slice(0, 4),
           name: c.name,
         }))}

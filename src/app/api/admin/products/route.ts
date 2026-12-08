@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { PRODUCTS, CATEGORIES, type Product } from "@/data/catalog";
+import { loadCustomCategories } from "@/lib/admin-server";
 
 // API para listar productos combinando catálogo base + overrides de D1 + custom de D1
 // GET: lista todos los productos con overrides aplicados
@@ -169,7 +170,7 @@ export async function GET(req: NextRequest) {
       limit,
       hasMore: offset + limit < total,
     },
-    categories: CATEGORIES,
+    categories: [...CATEGORIES, ...(await loadCustomCategories(db))],
   });
 }
 
