@@ -1,5 +1,5 @@
 {
-  "timestamp": 1792511668089,
+  "timestamp": 1796747208968,
   "outputDir": ".vercel/output/static/_worker.js",
   "versions": {
     "@cloudflare/next-on-pages": "1.13.16"
@@ -22,11 +22,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -36,7 +36,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/apply-marco-bulk.func.js",
-          "outputByteSize": 347281
+          "outputByteSize": 347513
         },
         {
           "relativePath": "/api/admin/apply-marco.func",
@@ -51,11 +51,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -65,7 +65,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/apply-marco.func.js",
-          "outputByteSize": 348130
+          "outputByteSize": 348362
         },
         {
           "relativePath": "/api/admin/auth.func",
@@ -80,11 +80,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -94,7 +94,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/auth.func.js",
-          "outputByteSize": 346825
+          "outputByteSize": 347057
         },
         {
           "relativePath": "/api/admin/bcv.func",
@@ -109,11 +109,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -123,7 +123,65 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/bcv.func.js",
-          "outputByteSize": 348769
+          "outputByteSize": 349001
+        },
+        {
+          "relativePath": "/api/admin/bulk.func",
+          "config": {
+            "runtime": "edge",
+            "name": "api/admin/bulk",
+            "deploymentTarget": "v8-worker",
+            "entrypoint": "index.js",
+            "assets": [],
+            "framework": {
+              "slug": "nextjs",
+              "version": "16.3.3"
+            },
+            "environment": {
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
+            }
+          },
+          "route": {
+            "path": "/api/admin/bulk",
+            "overrides": [
+              "/api/admin/bulk.rsc"
+            ]
+          },
+          "outputPath": "__next-on-pages-dist__/functions/api/admin/bulk.func.js",
+          "outputByteSize": 827566
+        },
+        {
+          "relativePath": "/api/admin/categories.func",
+          "config": {
+            "runtime": "edge",
+            "name": "api/admin/categories",
+            "deploymentTarget": "v8-worker",
+            "entrypoint": "index.js",
+            "assets": [],
+            "framework": {
+              "slug": "nextjs",
+              "version": "16.3.3"
+            },
+            "environment": {
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
+            }
+          },
+          "route": {
+            "path": "/api/admin/categories",
+            "overrides": [
+              "/api/admin/categories.rsc"
+            ]
+          },
+          "outputPath": "__next-on-pages-dist__/functions/api/admin/categories.func.js",
+          "outputByteSize": 828103
         },
         {
           "relativePath": "/api/admin/convert-webp.func",
@@ -138,11 +196,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -152,7 +210,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/convert-webp.func.js",
-          "outputByteSize": 348482
+          "outputByteSize": 348714
         },
         {
           "relativePath": "/api/admin/list-images.func",
@@ -167,11 +225,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -181,7 +239,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/list-images.func.js",
-          "outputByteSize": 347186
+          "outputByteSize": 347418
         },
         {
           "relativePath": "/api/admin/marcos.func",
@@ -196,11 +254,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -210,7 +268,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/marcos.func.js",
-          "outputByteSize": 350178
+          "outputByteSize": 350410
         },
         {
           "relativePath": "/api/admin/products/[id].func",
@@ -225,11 +283,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -239,7 +297,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/products/[id].func.js",
-          "outputByteSize": 827487
+          "outputByteSize": 827719
         },
         {
           "relativePath": "/api/admin/products.func",
@@ -254,11 +312,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -268,7 +326,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/products.func.js",
-          "outputByteSize": 828862
+          "outputByteSize": 830445
         },
         {
           "relativePath": "/api/admin/replace-image.func",
@@ -283,11 +341,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -297,7 +355,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/admin/replace-image.func.js",
-          "outputByteSize": 348070
+          "outputByteSize": 348302
         },
         {
           "relativePath": "/api/bcv.func",
@@ -312,11 +370,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -326,7 +384,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/bcv.func.js",
-          "outputByteSize": 348617
+          "outputByteSize": 348849
         },
         {
           "relativePath": "/api/debug-env.func",
@@ -341,11 +399,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -355,7 +413,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/debug-env.func.js",
-          "outputByteSize": 349111
+          "outputByteSize": 349343
         },
         {
           "relativePath": "/api/debug-write.func",
@@ -370,11 +428,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -384,7 +442,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/debug-write.func.js",
-          "outputByteSize": 347065
+          "outputByteSize": 347297
         },
         {
           "relativePath": "/api/img/[sku].func",
@@ -399,11 +457,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -413,7 +471,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/img/[sku].func.js",
-          "outputByteSize": 349037
+          "outputByteSize": 349269
         },
         {
           "relativePath": "/api/marco.func",
@@ -428,11 +486,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -442,7 +500,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api/marco.func.js",
-          "outputByteSize": 347222
+          "outputByteSize": 347454
         },
         {
           "relativePath": "/api.func",
@@ -457,11 +515,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -471,7 +529,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/api.func.js",
-          "outputByteSize": 346210
+          "outputByteSize": 346442
         },
         {
           "relativePath": "/catalogo/[slug].func",
@@ -486,11 +544,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -500,7 +558,7 @@
             ]
           },
           "outputPath": "__next-on-pages-dist__/functions/catalogo/[slug].func.js",
-          "outputByteSize": 2019593
+          "outputByteSize": 2020776
         }
       ],
       "prerendered": [
@@ -509,7 +567,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -767,7 +825,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -1024,7 +1082,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -1282,7 +1340,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -1540,7 +1598,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -1798,7 +1856,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -2056,7 +2114,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -2313,7 +2371,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -2571,7 +2629,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -2829,7 +2887,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -3087,7 +3145,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -3345,7 +3403,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -3602,7 +3660,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -3860,7 +3918,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -4118,7 +4176,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -4376,7 +4434,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -4635,7 +4693,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -4892,7 +4950,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -5150,7 +5208,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -5408,7 +5466,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -5666,7 +5724,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -5925,7 +5983,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -6182,7 +6240,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -6440,7 +6498,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -6698,7 +6756,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -6956,7 +7014,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -7215,7 +7273,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -7472,7 +7530,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -7730,7 +7788,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -7988,7 +8046,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -8246,7 +8304,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -8505,7 +8563,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -8762,7 +8820,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -9020,7 +9078,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -9278,7 +9336,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -9536,7 +9594,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -9795,7 +9853,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -10052,7 +10110,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -10310,7 +10368,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -10568,7 +10626,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -10826,7 +10884,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -11085,7 +11143,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -11342,7 +11400,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -11600,7 +11658,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -11858,7 +11916,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -12116,7 +12174,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -12375,7 +12433,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -12632,7 +12690,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -12890,7 +12948,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -13148,7 +13206,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -13406,7 +13464,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -13665,7 +13723,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -13922,7 +13980,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -14180,7 +14238,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -14438,7 +14496,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -14696,7 +14754,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -14955,7 +15013,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -15212,7 +15270,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -15470,7 +15528,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -15728,7 +15786,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -15986,7 +16044,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -16245,7 +16303,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -16502,7 +16560,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -16760,7 +16818,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -17018,7 +17076,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -17276,7 +17334,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -17535,7 +17593,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -17792,7 +17850,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -18050,7 +18108,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -18308,7 +18366,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -18566,7 +18624,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -18825,7 +18883,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -19082,7 +19140,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -19340,7 +19398,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -19598,7 +19656,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -19856,7 +19914,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -20115,7 +20173,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -20372,7 +20430,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -20630,7 +20688,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -20888,7 +20946,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -21146,7 +21204,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -21405,7 +21463,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -21662,7 +21720,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -21920,7 +21978,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -22178,7 +22236,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -22436,7 +22494,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -22695,7 +22753,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -22952,7 +23010,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -23210,7 +23268,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -23468,7 +23526,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -23726,7 +23784,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -23985,7 +24043,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -24242,7 +24300,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -24500,7 +24558,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -24758,7 +24816,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -25016,7 +25074,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -25275,7 +25333,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -25532,7 +25590,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -25790,7 +25848,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -26048,7 +26106,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -26306,7 +26364,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -26564,7 +26622,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -26821,7 +26879,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -27079,7 +27137,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -27337,7 +27395,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -27595,7 +27653,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -27853,7 +27911,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -28110,7 +28168,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -28368,7 +28426,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -28626,7 +28684,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -28884,7 +28942,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -29142,7 +29200,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -29399,7 +29457,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -29657,7 +29715,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -29915,7 +29973,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -30173,7 +30231,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -30433,7 +30491,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -30690,7 +30748,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -30948,7 +31006,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -31206,7 +31264,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -31464,7 +31522,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -31722,7 +31780,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -31979,7 +32037,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -32237,7 +32295,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -32495,7 +32553,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -32753,7 +32811,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -33011,7 +33069,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -33268,7 +33326,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -33526,7 +33584,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -33784,7 +33842,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -34053,11 +34111,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34079,11 +34137,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34105,11 +34163,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34131,15 +34189,67 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
             "path": "/api/admin/bcv.rsc",
+            "overrides": []
+          }
+        },
+        {
+          "reason": "unnecessary rsc function",
+          "relativePath": "/api/admin/bulk.rsc.func",
+          "config": {
+            "runtime": "edge",
+            "name": "api/admin/bulk",
+            "deploymentTarget": "v8-worker",
+            "entrypoint": "index.js",
+            "assets": [],
+            "framework": {
+              "slug": "nextjs",
+              "version": "16.3.3"
+            },
+            "environment": {
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
+            }
+          },
+          "route": {
+            "path": "/api/admin/bulk.rsc",
+            "overrides": []
+          }
+        },
+        {
+          "reason": "unnecessary rsc function",
+          "relativePath": "/api/admin/categories.rsc.func",
+          "config": {
+            "runtime": "edge",
+            "name": "api/admin/categories",
+            "deploymentTarget": "v8-worker",
+            "entrypoint": "index.js",
+            "assets": [],
+            "framework": {
+              "slug": "nextjs",
+              "version": "16.3.3"
+            },
+            "environment": {
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
+            }
+          },
+          "route": {
+            "path": "/api/admin/categories.rsc",
             "overrides": []
           }
         },
@@ -34157,11 +34267,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34183,11 +34293,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34209,11 +34319,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34235,11 +34345,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34261,11 +34371,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34287,11 +34397,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34313,11 +34423,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34339,11 +34449,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34365,11 +34475,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34391,11 +34501,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34417,11 +34527,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34443,11 +34553,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34469,11 +34579,11 @@
               "version": "16.3.3"
             },
             "environment": {
-              "__NEXT_BUILD_ID": "qz99TzJL5JGb8BcjFos_p",
-              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "SAymXdhs7itk+pMq8/2aU17LTeQAgDsUd/VbQKrJPFQ=",
-              "__NEXT_PREVIEW_MODE_ID": "be5ec4e6f71f52400b315726d3c566c9",
-              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bd9cd43bf5d6645e3a2b31f5d02cd65d202bb8c60e4212282b611418d104df65",
-              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4a7723ce6a657a37a0c24ebf253f92b898a2430272fa1fedb5800699c84a8476"
+              "__NEXT_BUILD_ID": "hfa-g8Sa61Thi2ydrZ3V3",
+              "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ba2YPaPeHIiBqlWCB8Yt2QEB1LfnFKdEtUf9Jl6ELwA=",
+              "__NEXT_PREVIEW_MODE_ID": "c993cea9f17a9cf288ad2f4082ff4b8d",
+              "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "08dcd118b2bcf3a3874b062eaf8a130686d257971708729c49ecc7aa4131bed9",
+              "__NEXT_PREVIEW_MODE_SIGNING_KEY": "1dbf022ef2749c48ba5cb2f6c7da55bcd0d2141653b49cf85c89cf17c00b0ac3"
             }
           },
           "route": {
@@ -34487,7 +34597,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -34734,7 +34844,7 @@
           "config": {
             "operationType": "ISR",
             "handler": "___next_launcher.cjs",
-            "runtime": "nodejs24.x",
+            "runtime": "nodejs26.x",
             "architecture": "x86_64",
             "environment": {},
             "supportsMultiPayloads": true,
@@ -34985,16 +35095,18 @@
       "/500.rsc.json",
       "/500.segments/_tree.segment.rsc.json",
       "/_next/static/chunks/06niaxhv82ss2.js",
+      "/_next/static/chunks/09f8m3hxwcv4w.js",
       "/_next/static/chunks/0cz1d0mv5g_q7.js",
-      "/_next/static/chunks/0mgmx66aan29w.js",
       "/_next/static/chunks/0tdc273enpd9w.js",
+      "/_next/static/chunks/0u0-x_jfnwhyc.js",
       "/_next/static/chunks/11w1n9origd5_.js",
       "/_next/static/chunks/134rvz0qwgxdh.js",
       "/_next/static/chunks/15j2-9s9mma4a.js",
-      "/_next/static/chunks/170g-uph76urg.css",
+      "/_next/static/chunks/1c25i3zs3wy_7.css",
       "/_next/static/chunks/1lyvzun-3xo8p.js",
       "/_next/static/chunks/1td12p4148rcn.js",
-      "/_next/static/chunks/2-vs9inuvclob.js",
+      "/_next/static/chunks/1wbibw4qshb6h.js",
+      "/_next/static/chunks/223xfoal0w9sv.js",
       "/_next/static/chunks/22i43cg4l4-dq.js",
       "/_next/static/chunks/22i8aci-u_zt4.js",
       "/_next/static/chunks/26tn_udrik2l4.js",
@@ -35003,16 +35115,17 @@
       "/_next/static/chunks/2rpz-n2nk1rgg.js",
       "/_next/static/chunks/2xffurlrwmbl9.js",
       "/_next/static/chunks/310vm2bl3xxpt.js",
-      "/_next/static/chunks/33mye5bizduin.js",
-      "/_next/static/chunks/3csjywbymq1bf.js",
-      "/_next/static/chunks/3ed-ye1e62t4-.js",
       "/_next/static/chunks/3fntmmi971322.js",
-      "/_next/static/chunks/3jpaq9-9i1sf3.js",
+      "/_next/static/chunks/3hqf1xpoum_y7.js",
       "/_next/static/chunks/3ljcmlrqvl_oz.js",
+      "/_next/static/chunks/3nt-yxzy869ev.js",
       "/_next/static/chunks/42bk9t0kv2bvn.js",
       "/_next/static/chunks/42jll_8_2jieh.js",
       "/_next/static/chunks/43mbct9owynfn.js",
       "/_next/static/chunks/turbopack-365jcltt9-dm2.js",
+      "/_next/static/hfa-g8Sa61Thi2ydrZ3V3/_buildManifest.js",
+      "/_next/static/hfa-g8Sa61Thi2ydrZ3V3/_clientMiddlewareManifest.js",
+      "/_next/static/hfa-g8Sa61Thi2ydrZ3V3/_ssgManifest.js",
       "/_next/static/media/0a7740363b4d4863-s.3ji57o093q1kd.woff2",
       "/_next/static/media/0da9c7f357bd9d4d-s.1975l3y3401x_.woff2",
       "/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2",
@@ -35033,9 +35146,6 @@
       "/_next/static/media/bdc7e24a509eb931-s.0ynx40_3oa9rk.woff2",
       "/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2",
       "/_next/static/not-found.txt",
-      "/_next/static/qz99TzJL5JGb8BcjFos_p/_buildManifest.js",
-      "/_next/static/qz99TzJL5JGb8BcjFos_p/_clientMiddlewareManifest.js",
-      "/_next/static/qz99TzJL5JGb8BcjFos_p/_ssgManifest.js",
       "/brand/banner-mundonet.jpg",
       "/brand/logo-mundonet.jpg",
       "/camaras/instalacion-de-camaras-de-seguridad-en-barinas-mundonet-acarigua.jpeg",
@@ -35066,7 +35176,7 @@
       "wasm": {},
       "manifest": {
         "__RSC_SERVER_MANIFEST": {
-          "consumers": 17,
+          "consumers": 19,
           "newDest": "__next-on-pages-dist__/manifest/__RSC_SERVER_MANIFEST.js",
           "byteLength": 193,
           "consumersList": [
@@ -35075,6 +35185,8 @@
             "/api/admin/apply-marco.func/index.js",
             "/api/admin/auth.func/index.js",
             "/api/admin/bcv.func/index.js",
+            "/api/admin/bulk.func/index.js",
+            "/api/admin/categories.func/index.js",
             "/api/admin/convert-webp.func/index.js",
             "/api/admin/list-images.func/index.js",
             "/api/admin/marcos.func/index.js",

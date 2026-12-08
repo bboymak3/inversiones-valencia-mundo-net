@@ -1,5 +1,6 @@
 {
   "version": 3,
+  "daemons": {},
   "routes": [
     {
       "src": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$",
@@ -222,7 +223,7 @@
       "handle": "hit"
     },
     {
-      "src": "/_next/static/(?:[^/]+/pages|pages|chunks|runtime|css|image|media|qz99TzJL5JGb8BcjFos_p)/.+",
+      "src": "/_next/static/(?:[^/]+/pages|pages|chunks|runtime|css|image|media|hfa\\-g8Sa61Thi2ydrZ3V3)/.+",
       "headers": {
         "cache-control": "public,max-age=31536000,immutable"
       },
