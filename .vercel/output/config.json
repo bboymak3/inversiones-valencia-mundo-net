@@ -223,7 +223,7 @@
       "handle": "hit"
     },
     {
-      "src": "/_next/static/(?:[^/]+/pages|pages|chunks|runtime|css|image|media|hfa\\-g8Sa61Thi2ydrZ3V3)/.+",
+      "src": "/_next/static/(?:[^/]+/pages|pages|chunks|runtime|css|image|media|8H0nw4KgZPkv389s1T5ie)/.+",
       "headers": {
         "cache-control": "public,max-age=31536000,immutable"
       },

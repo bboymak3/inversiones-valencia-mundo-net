@@ -1,7 +1,7 @@
 [
   {
     "route": "/admin",
-    "firstLoadUncompressedJsBytes": 1169521,
+    "firstLoadUncompressedJsBytes": 1169181,
     "firstLoadChunkPaths": [
       ".next/static/chunks/06niaxhv82ss2.js",
       ".next/static/chunks/26tn_udrik2l4.js",
@@ -9,7 +9,7 @@
       ".next/static/chunks/09f8m3hxwcv4w.js",
       ".next/static/chunks/22i8aci-u_zt4.js",
       ".next/static/chunks/223xfoal0w9sv.js",
-      ".next/static/chunks/3hqf1xpoum_y7.js",
+      ".next/static/chunks/3rcaxbinpicdi.js",
       ".next/static/chunks/42jll_8_2jieh.js",
       ".next/static/chunks/310vm2bl3xxpt.js",
       ".next/static/chunks/43mbct9owynfn.js",
