@@ -220,11 +220,6 @@ function LoginForm({ onLogin }: { onLogin: (token: string) => void }) {
               {loading ? <Loader2 className="h-4 w-4 animate-spin mr-2" /> : <LayoutDashboard className="h-4 w-4 mr-2" />}
               Ingresar al panel
             </Button>
-            <div className="text-xs text-center text-gray-500 bg-emerald-50 rounded-lg p-3 border border-emerald-100">
-              <strong>Contraseña por defecto:</strong> valencia2025
-              <br />
-              <span className="text-gray-400">(cámbiala en producción con la variable ADMIN_PASSWORD)</span>
-            </div>
           </form>
         </div>
         <div className="text-center mt-4 text-emerald-100 text-xs">
