@@ -14,7 +14,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  CATEGORIES,
   PRODUCTS,
   type Product,
   buildProductWhatsAppLink,
@@ -245,7 +244,7 @@ export function Catalog() {
 
   // Cargar productos desde API (catálogo base + overrides de D1)
   // Se actualiza automáticamente cuando el admin hace cambios
-  const { products: allProducts } = useProducts();
+  const { products: allProducts, categories, loading } = useProducts();
 
   const openDetail = (p: Product) => {
     setDetailProduct(p);
@@ -310,7 +309,7 @@ export function Catalog() {
 
         {/* Enlaces rápidos a categorías (landing pages) */}
         <div className="mb-8 flex flex-wrap gap-2 justify-center">
-          {CATEGORIES.slice(0, 8).map((cat) => (
+          {categories.slice(0, 8).map((cat) => (
             <Link
               key={cat.id}
               href={`/catalogo/${cat.slug}`}
@@ -351,7 +350,7 @@ export function Catalog() {
               <Filter className="h-3.5 w-3.5 mr-1" />
               Todos ({totalProducts})
             </Button>
-            {CATEGORIES.map((cat) => {
+            {categories.map((cat) => {
               const count = allProducts.filter((p) => p.categoryId === cat.id).length;
               return (
                 <Button
@@ -391,7 +390,9 @@ export function Catalog() {
         </div>
 
         {/* Products grid */}
-        {filtered.length === 0 ? (
+        {loading && filtered.length === 0 ? (
+          <div className="py-20 text-center text-gray-500">Cargando productos…</div>
+        ) : filtered.length === 0 ? (
           <div className="text-center py-20">
             <div className="text-6xl mb-4">🔍</div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">
@@ -458,7 +459,7 @@ export function CatalogHome() {
     setDetailOpen(true);
   };
 
-  const { products: allProducts } = useProducts();
+  const { products: allProducts, categories, loading } = useProducts();
 
   // Filtrar SOLO productos de cámaras y redes
   const homeProducts = useMemo(() => {
@@ -473,7 +474,7 @@ export function CatalogHome() {
   }, [allProducts]);
 
   // Categorías para mostrar como tarjetas (solo las permitidas)
-  const homeCategories = CATEGORIES.filter((c) =>
+  const homeCategories = categories.filter((c) =>
     HOME_ALLOWED_CATEGORIES.includes(c.id)
   );
 

@@ -15923,12 +15923,27 @@ export function getFeaturedProducts(limit = 8): Product[] {
   return PRODUCTS.filter((p) => p.isFeatured).slice(0, limit);
 }
 
+// Categorías creadas desde el panel admin (llegan desde la API y se registran aquí)
+const EXTRA_CATEGORIES: Category[] = [];
+
+export function registerCategories(list: Category[]) {
+  for (const cat of list) {
+    if (!CATEGORIES.some((c) => c.id === cat.id) && !EXTRA_CATEGORIES.some((c) => c.id === cat.id)) {
+      EXTRA_CATEGORIES.push(cat);
+    }
+  }
+}
+
+export function getAllCategories(): Category[] {
+  return [...CATEGORIES, ...EXTRA_CATEGORIES];
+}
+
 export function getCategoryById(id: string): Category | undefined {
-  return CATEGORIES.find((c) => c.id === id);
+  return getAllCategories().find((c) => c.id === id);
 }
 
 export function getCategoryBySlug(slug: string): Category | undefined {
-  return CATEGORIES.find((c) => c.slug === slug);
+  return getAllCategories().find((c) => c.slug === slug);
 }
 
 export function buildWhatsAppLink(message: string): string {

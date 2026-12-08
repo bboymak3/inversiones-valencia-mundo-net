@@ -287,3 +287,18 @@ CREATE INDEX IF NOT EXISTS idx_ivmn_custom_sku ON ivmn_custom_products(sku);
 CREATE INDEX IF NOT EXISTS idx_ivmn_custom_category ON ivmn_custom_products(category_id);
 CREATE INDEX IF NOT EXISTS idx_ivmn_custom_active ON ivmn_custom_products(is_active);
 
+
+-- --------------------------------------------------------
+-- Tabla: ivmn_custom_categories
+-- Categorías creadas desde el panel admin (se suman a las del catálogo base).
+-- La API también la crea sola si no existe.
+-- --------------------------------------------------------
+CREATE TABLE IF NOT EXISTS ivmn_custom_categories (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  slug TEXT NOT NULL UNIQUE,
+  description TEXT,
+  icon TEXT,
+  sort_order INTEGER DEFAULT 100,
+  created_at TEXT DEFAULT (datetime('now'))
+);

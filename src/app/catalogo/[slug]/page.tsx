@@ -18,12 +18,10 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  CATEGORIES,
   PRODUCTS,
   type Product,
   buildProductWhatsAppLink,
   getCategoryById,
-  getCategoryBySlug,
   WHATSAPP_NUMBER,
 } from "@/data/catalog";
 import { useCart } from "@/lib/cart-store";
@@ -221,13 +219,13 @@ export default function CategoriaPage() {
   const router = useRouter();
   const slug = params.slug as string;
 
-  const { products: allProducts } = useProducts();
+  const { products: allProducts, categories, loading } = useProducts();
   const [searchTerm, setSearchTerm] = useState("");
   const [sortBy, setSortBy] = useState<"featured" | "price-asc" | "price-desc">("featured");
   const [detailProduct, setDetailProduct] = useState<Product | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
 
-  const category = getCategoryBySlug(slug);
+  const category = categories.find((c) => c.slug === slug);
 
   const filtered = useMemo(() => {
     if (!category) return [];
@@ -256,6 +254,14 @@ export default function CategoriaPage() {
 
     return list;
   }, [allProducts, category, searchTerm, sortBy]);
+
+  if (!category && loading) {
+    return (
+      <div className="min-h-[60vh] flex items-center justify-center text-gray-500">
+        Cargando…
+      </div>
+    );
+  }
 
   if (!category) {
     return (
@@ -336,7 +342,9 @@ export default function CategoriaPage() {
         </div>
 
         {/* Products grid */}
-        {filtered.length === 0 ? (
+        {loading && filtered.length === 0 ? (
+          <div className="py-20 text-center text-gray-500">Cargando productos…</div>
+        ) : filtered.length === 0 ? (
           <div className="text-center py-20">
             <div className="text-6xl mb-4">🔍</div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">No encontramos productos</h3>
